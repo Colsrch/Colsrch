@@ -1,1 +1,1 @@
-![github contribution grid snake animation](https://raw.githubusercontent.com/Colsrch/Colsrch/output/github-contribution-grid-snake.svg)
+[![@Colsrch's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Colsrch&theme=0)](https://git-wrapped.com/2026/Colsrch)
